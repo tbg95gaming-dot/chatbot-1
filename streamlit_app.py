@@ -38,7 +38,7 @@ else:
         st.session_state.messages.append({"role": "user", "content": prompt})
         with st.chat_message("user"):
             response=client.models.generate_content(
-                model='gemini-2.5-flash', contents=st.session_state.messages'
+                model='gemini-2.5-flash', contents=st.session_state.messages)
     
             st.markdown(prompt)
 
