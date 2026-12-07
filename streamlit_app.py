@@ -1,5 +1,5 @@
 import streamlit as st
-from openai import OpenAI
+from google import genai
 
 # Show title and description.
 st.title("💬 Chatbot")
@@ -18,7 +18,7 @@ if not openai_api_key:
 else:
 
     # Create an OpenAI client.
-    client = OpenAI(api_key=openai_api_key)
+    Client=genai.Client()
 
     # Create a session state variable to store the chat messages. This ensures that the
     # messages persist across reruns.
